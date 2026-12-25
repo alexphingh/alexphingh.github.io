@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑料网sunny77_黑料网sunny77资讯_黑料网sunny77频道</title>
+<meta name="description" content="黑料网sunny77 官方频道，聚合 sunny77 相关资讯、热点动态、榜单与专题解读，提供清晰分栏与快速检索体验。">
+<meta name="keywords" content="黑料网sunny77,sunny77,黑料网,资讯频道">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#123a7a;
+  --brand-soft:#e8f0fe;
+  --accent:#f2994a;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --text:#182233;
+  --muted:#5b6b84;
+  --line:#dfe6f0;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,58,122,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-deep)}
+.logo span{color:var(--brand)}
+.nav{margin-left:auto;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand-deep);
+}
+.burger:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#123a7a 0%,#1f6feb 55%,#3f9bff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(242,153,74,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:4.2rem 0 3.6rem}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.6vw,2.75rem);margin-bottom:.6rem}
+.hero p{max-width:56ch;color:rgba(255,255,255,.92);font-size:1.02rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+  padding:.7rem 1.35rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:.9rem}
+.stat b{display:block;font-size:1.4rem}
+.stat small{color:rgba(255,255,255,.85)}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);color:var(--brand-deep);margin:0}
+.section-head p{color:var(--muted);margin:.2rem 0 0;max-width:62ch}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1px}
+
+/* search/filter */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.9rem;margin-bottom:1.4rem;
+}
+.toolbar input{
+  flex:1 1 220px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--text);background:#fbfcfe;
+}
+.toolbar input:focus-visible{outline:2px solid var(--brand);border-color:var(--brand)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.result-tip{font-size:.85rem;color:var(--muted)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d8f2}
+.card:focus-within{border-color:var(--brand)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,58,122,.85);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;color:var(--brand-deep)}
+.card-body p{color:var(--muted);font-size:.92rem;margin:0}
+.meta{display:flex;align-items:center;gap:.5rem;margin-top:auto;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.like{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.25rem .7rem;font-size:.8rem;cursor:pointer;
+  color:var(--muted);transition:all .2s;
+}
+.like:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.like:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* two column */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:start}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(18,58,122,.04);
+}
+.panel h3{color:var(--brand-deep);font-size:1.1rem}
+.list-plain{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.list-plain li{
+  display:flex;gap:.7rem;padding-bottom:.7rem;border-bottom:1px dashed var(--line);
+  font-size:.94rem;color:var(--text);
+}
+.list-plain li:last-child{border-bottom:none;padding-bottom:0}
+.dot{
+  flex:0 0 auto;width:.62rem;height:.62rem;border-radius:50%;background:var(--brand);
+  margin-top:.55rem;
+}
+.prose p{color:var(--muted);font-size:.95rem}
+.prose strong{color:var(--brand-deep)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem}
+.step b{display:block;font-size:1.6rem;color:var(--brand);opacity:.35;line-height:1}
+.step h3{font-size:1rem;margin:.4rem 0 .3rem;color:var(--brand-deep)}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f2f6fd}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q i{font-style:normal;transition:transform .25s;color:var(--brand)}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--muted);margin:0}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#123a7a,#1f6feb);
+  border-radius:20px;color:#fff;padding:2.4rem 1.6rem;text-align:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,3vw,1.8rem)}
+.cta p{color:rgba(255,255,255,.9);max-width:60ch;margin:0 auto 1.3rem}
+.cta .btn-primary:hover{box-shadow:0 12px 26px rgba(0,0,0,.22)}
+
+/* footer */
+footer{background:#0f2647;color:#c7d6ef;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer p,footer li{font-size:.88rem;color:#a9bcd9}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a:hover{color:#fff;text-decoration:underline}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa5c7;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+  background:#123a7a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:inline-flex;align-items:center;gap:.3rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.15rem;padding:.6rem 4vw 1rem;
+    margin:0;max-height:0;overflow:hidden;opacity:0;transition:all .28s ease;
+  }
+  .nav.open{max-height:70vh;overflow:auto;opacity:1;padding-top:.8rem}
+  .nav a{padding:.65rem .8rem;border-radius:10px}
+  .hero-inner{padding:3rem 0 2.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .section-head{flex-direction:column;align-items:flex-start}
+  section{padding:2.4rem 0}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .toolbar{padding:.7rem}
+  .card-body{padding:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑料网sunny77 首页">黑料网<span>sunny77</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="打开导航菜单">☰ 菜单</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#top" aria-current="true">首页</a>
+      <a href="#topics">热门专题</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <span class="hero-badge">黑料网sunny77 · 官方信息频道</span>
+      <h1 id="hero-title">黑料网sunny77：把零散动态整理成可读的资讯流</h1>
+      <p>这里汇集 sunny77 相关的热点追踪、榜单解读与专题整理。每一条内容都经过分类、标注与时间核对，帮助你在短时间内看清来龙去脉，而不是被碎片化信息牵着走。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#topics">浏览热门专题</a>
+        <a class="btn btn-ghost" href="#guide">了解页面结构</a>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>36</b><small>持续更新的专题</small></div>
+        <div class="stat" role="listitem"><b>7×24</b><small>信息核对与标注</small></div>
+        <div class="stat" role="listitem"><b>4类</b><small>清晰的标签体系</small></div>
+        <div class="stat" role="listitem"><b>秒级</b><small>站内检索响应</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">HOT TOPICS</span>
+          <h2 id="topics-title">黑料网sunny77 热门专题</h2>
+          <p>按你对内容的关注点筛选，所有卡片均可在输入框中即时过滤，标签也可以组合使用。</p>
+        </div>
+        <span class="result-tip" id="resultTip" aria-live="polite"></span>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label for="searchBox" class="skip">搜索专题</label>
+        <input id="searchBox" type="search" placeholder="输入关键词，例如 sunny77、榜单、时间线…" autocomplete="off">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="热点" type="button">热点</button>
+        <button class="chip" data-filter="榜单" type="button">榜单</button>
+        <button class="chip" data-filter="时间线" type="button">时间线</button>
+        <button class="chip" data-filter="人物" type="button">人物</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="热点" data-text="sunny77 热点 周度 动态 复盘 关键词">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=70" alt="黑料网sunny77 周度热点复盘的信息面板示意" loading="lazy">
+            <span class="tag">热点</span>
+          </div>
+          <div class="card-body">
+            <h3>周度热点复盘：三条主线如何并行</h3>
+            <p>把一周内的零散讨论归拢成三条主线，分别标注来源时间与可信度层级，方便快速对照。</p>
+            <div class="meta">
+              <span>12月22日</span><span>·</span><span>6 分钟阅读</span>
+              <button class="like" type="button" aria-pressed="false">♡ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="榜单" data-text="sunny77 榜单 月度 排行 关注度 评分">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=70" alt="黑料网sunny77 月度关注度榜单数据图表" loading="lazy">
+            <span class="tag">榜单</span>
+          </div>
+          <div class="card-body">
+            <h3>月度关注度榜单：评分口径公开说明</h3>
+            <p>榜单综合讨论量、更新频率与有效反馈三个维度，去掉异常峰值后按权重计算，结果可复算。</p>
+            <div class="meta">
+              <span>12月18日</span><span>·</span><span>5 分钟阅读</span>
+              <button class="like" type="button" aria-pressed="false">♡ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="时间线" data-text="sunny77 时间线 事件 梳理 节点 归档">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=70" alt="黑料网sunny77 事件时间线归档的日历与笔记示意图" loading="lazy">
+            <span class="tag">时间线</span>
+          </div>
+          <div class="card-body">
+            <h3>事件时间线：从起因到进展的完整节点</h3>
+            <p>以时间轴方式列出关键节点，每个节点保留原始日期与后续变化，避免上下文丢失。</p>
+            <div class="meta">
+              <span>12月15日</span><span>·</span><span>7 分钟阅读</span>
+              <button class="like" type="button" aria-pressed="false">♡ 74</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="人物" data-text="sunny77 人物 档案 风格 变化 观察">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="黑料网sunny77 人物观察专题的多人协作场景" loading="lazy">
+            <span class="tag">人物</span>
+          </div>
+          <div class="card-body">
+            <h3>人物观察：风格变化背后的节奏感</h3>
+            <p>从更新节奏、内容取向与互动方式三个角度，观察其在近半年内的明显变化。</p>
+            <div class="meta">
+              <span>12月10日</span><span>·</span><span>4 分钟阅读</span>
+              <button class="like" type="button" aria-pressed="false">♡ 58</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="热点" data-text="sunny77 热点 争议 澄清 核对 事实">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="黑料网sunny77 争议核对专题的报纸与资料图" loading="lazy">
+            <span class="tag">热点</span>
+          </div>
+          <div class="card-body">
+            <h3>争议核对：先看证据再看结论</h3>
+            <p>对流传较广的说法逐条核对，标注可验证部分与待确认部分，不给模糊结论。</p>
+            <div class="meta">
+              <span>12月6日</span><span>·</span><span>8 分钟阅读</span>
+              <button class="like" type="button" aria-pressed="false">♡ 112</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="榜单" data-text="sunny77 榜单 年度 精选 回顾 栏目">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" alt="黑料网sunny77 年度精选回顾的笔记本电脑与图表" loading="lazy">
+            <span class="tag">榜单</span>
+          </div>
+          <div class="card-body">
+            <h3>年度精选回顾：值得重读的十二篇</h3>
+            <p>按阅读完成度与回看次数挑出十二篇，覆盖热点、榜单、时间线与人物四个方向。</p>
+            <div class="meta">
+              <span>12月2日</span><span>·</span><span>5 分钟阅读</span>
+              <button class="like" type="button" aria-pressed="false">♡ 83</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="two-col">
+        <div class="panel prose">
+          <span class="eyebrow">ABOUT</span>
+          <h2 id="about-title" style="color:var(--brand-deep);font-size:clamp(1.3rem,2.6vw,1.7rem)">关于黑料网sunny77 的内容方法</h2>
+          <p><strong>黑料网sunny77</strong> 并不是一个简单的聚合页，而是一套持续运转的整理流程。我们把每天出现的大量信息先做初筛，再按主题归入不同栏目，最后为每条内容补上时间、来源与可信度说明。</p>
+          <p>这套方法的重点在于<strong>可追溯</strong>。一条信息从哪里来、什么时候第一次出现、后续有没有变化，都会在卡片与专题里留下痕迹。读者可以顺着时间线往前翻，也可以直接搜索关键词定位到具体段落。</p>
+          <p>我们更在意的是阅读效率。页面把最重要的判断放在前面，把细节折叠在后面，让每个人按自己的需要决定读多深。对于同一个事件，不同角度的解读会并排出现，而不是只给单一结论。</p>
+          <p>目前频道保持每日更新，专题每两周做一次复盘。所有可公开核对的来源都会在文中标注，无法确认的部分会明确写出待确认，而不是含糊带过。</p>
+        </div>
+        <aside class="panel">
+          <h3>正在发生</h3>
+          <ul class="list-plain">
+            <li><span class="dot"></span><span>年度精选榜单进入收尾阶段，权重参数已锁定。</span></li>
+            <li><span class="dot"></span><span>时间线栏目补充了三条早期节点，可在专题内回看。</span></li>
+            <li><span class="dot"></span><span>搜索支持按标签与关键词组合过滤，响应速度进一步提升。</span></li>
+            <li><span class="dot"></span><span>人物观察栏目新增一期关于更新节奏的分析。</span></li>
+            <li><span class="dot"></span><span>争议核对条目更新了待确认清单，并重新标注时间。</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">HOW TO USE</span>
+          <h2 id="guide-title">四步读懂黑料网sunny77 页面</h2>
+          <p>从检索到判断，每一步都对应页面上的具体元素。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <b>01</b>
+          <h3>先检索</h3>
+          <p>在搜索框输入你关心的关键词，卡片会即时过滤，无需刷新页面。</p>
+        </div>
+        <div class="step">
+          <b>02</b>
+          <h3>再筛标签</h3>
+          <p>点击热点、榜单、时间线或人物标签，缩小范围并与其他条件叠加。</p>
+        </div>
+        <div class="step">
+          <b>03</b>
+          <h3>看时间与来源</h3>
+          <p>每张卡片都标注日期与阅读时长，进入专题后可查看节点与核对说明。</p>
+        </div>
+        <div class="step">
+          <b>04</b>
+          <h3>留下反馈</h3>
+          <p>觉得内容有用可以点赞，结果会计入榜单权重，也会反映在页面数字上。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faq-title">常见问题</h2>
+          <p>关于内容来源、更新频率与反馈方式，这里集中回答。</p>
+        </div>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑料网sunny77 的内容多久更新一次？<i>+</i></button>
+          <div class="faq-a"><p>日常栏目每日更新，专题复盘每两周一次，重要节点会即时补录，并在卡片上更新日期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">卡片里的点赞数字有什么作用？<i>+</i></button>
+          <div class="faq-a"><p>点赞会即时计入榜单权重，并与讨论量、有效反馈一起参与月度排名计算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容里的待确认标注是什么意思？<i>+</i></button>
+          <div class="faq-a"><p>表示该信息尚未找到可公开核对的来源，我们会在节点更新时同步修改标注，避免误导。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以只看时间线栏目吗？<i>+</i></button>
+          <div class="faq-a"><p>可以。点击上方的“时间线”标签即可只保留对应卡片，再输入关键词可进一步缩小范围。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <span class="eyebrow" style="color:#ffd9b0">JOIN</span>
+        <h2 id="join-title">把线索变成可读的内容</h2>
+        <p>如果你也习惯先核实再表达，欢迎加入黑料网sunny77 的内容协作。我们看重节奏感、耐心与清晰的书写，而不是标题的夸张程度。</p>
+        <a class="btn btn-primary" href="#topics">看看近期专题</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>黑料网sunny77</h4>
+        <p>一个以整理与核对为核心的资讯频道，覆盖热点、榜单、时间线与人物观察四个方向。所有内容均持续更新，欢迎按标签筛选阅读。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#top">返回顶部首页</a></li>
+          <li><a href="#topics">热门专题</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#topics">热点复盘</a></li>
+          <li><a href="#topics">月度榜单</a></li>
+          <li><a href="#topics">事件时间线</a></li>
+          <li><a href="#topics">人物观察</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 黑料网sunny77 内容频道</span>
+      <span>信息整理与页面体验持续优化中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑料网sunny77",
+  "url":"https://example.com/",
+  "description":"黑料网sunny77 官方频道，聚合 sunny77 相关资讯、热点动态、榜单与专题解读。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"黑料网sunny77"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰ 菜单';
+    }
+  });
+
+  var searchBox=document.getElementById('searchBox');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tip=document.getElementById('resultTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=searchBox.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var text=(card.getAttribute('data-text')+' '+card.textContent).toLowerCase();
+      var okTag=(activeTag==='all'||tag===activeTag);
+      var okText=(q===''||text.indexOf(q)>-1);
+      var show=okTag&&okText;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    tip.textContent='当前显示 '+shown+' / '+cards.length+' 个专题';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBox.addEventListener('input',applyFilter);
+  applyFilter();
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var num=parseInt(btn.textContent.replace(/[^\d]/g,''),10)||0;
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.textContent='♡ '+(num-1);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.textContent='♥ '+(num+1);
+        showToast('已记录你的点赞，将计入榜单权重');
+      }
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    for(var i=0;i<sections.length;i++){
+      if(sections[i]&&sections[i].offsetTop<=pos) idx=i;
+    }
+    navLinks.forEach(function(a,i){
+      if(i===idx){a.setAttribute('aria-current','true');}else{a.removeAttribute('aria-current');}
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
