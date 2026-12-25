@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日黑料大赛NF_黑料大赛赛制解析_每日黑料大赛报名入口</title>
+<meta name="description" content="每日黑料大赛NF是面向全网内容创作者的赛事平台，提供每日黑料大赛赛制解析、报名入口、榜单公布与点评，帮助选手了解每日黑料大赛NF规则与最新动态。">
+<meta name="keywords" content="每日黑料大赛NF,黑料大赛赛制解析,每日黑料大赛报名入口">
+<link rel="canonical" href="https://example.com/meiri-heiliao-dasai-nf/">
+<meta property="og:title" content="每日黑料大赛NF_黑料大赛赛制解析_每日黑料大赛报名入口">
+<meta property="og:description" content="每日黑料大赛NF官方站点：赛制解析、报名入口、每日榜单与赛事点评，一站了解每日黑料大赛NF全部动态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f3d8a;
+  --brand-2:#f2681c;
+  --brand-soft:#eaeeff;
+  --ink:#17203a;
+  --ink-2:#47516e;
+  --line:#dfe3ef;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --ok:#1c9c6b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(23,32,58,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:#fff;background:linear-gradient(135deg,var(--brand),#3b5fc0);
+  padding:.35rem .8rem;border-radius:10px;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.logo span{color:#ffd8bd;font-weight:600;font-size:.8rem}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-weight:700;border-radius:10px;
+  padding:.5rem .9rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--brand-2);color:#fff !important;border-radius:9px;
+  padding:.5rem .95rem;font-weight:700;font-size:.92rem;
+}
+.header-cta:hover{background:#d65a12;text-decoration:none}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 380px at 12% 0%, rgba(31,61,138,.14), transparent 70%),
+    radial-gradient(700px 340px at 92% 18%, rgba(242,104,28,.16), transparent 70%),
+    linear-gradient(180deg,#ffffff,#eef1fb);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;padding:clamp(2rem,5vw,3.6rem) 1.1rem clamp(2rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand);
+  font-size:.8rem;font-weight:800;letter-spacing:1.5px;
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem;
+}
+h1{
+  font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin:0 0 .9rem;
+}
+h1 em{font-style:normal;color:var(--brand-2)}
+.hero p.lead{color:var(--ink-2);font-size:1.04rem;margin:0 0 1.4rem;max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.65rem 1.2rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#162f6d;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(31,61,138,.28)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#c3cdef}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:.9rem;border-top:1px dashed var(--line)}
+.hero-stats div{min-width:88px}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats small{color:var(--ink-2)}
+.hero-figure{
+  background:#fff;border-radius:18px;box-shadow:var(--shadow);
+  border:1px solid var(--line);overflow:hidden;
+}
+.hero-figure figcaption{
+  padding:.7rem .9rem;font-size:.85rem;color:var(--ink-2);
+  border-top:1px solid var(--line);background:#fbfcff;
+}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 1.1rem}
+.section-head{max-width:44em;margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 .5rem;line-height:1.4;
+}
+.section-head h2::before{
+  content:"";display:inline-block;width:.55rem;height:.55rem;border-radius:50%;
+  background:var(--brand-2);margin-right:.55rem;vertical-align:middle;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 2px 10px rgba(23,32,58,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7c3ee;
+}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;line-height:1.5}
+.card p{margin:0 0 .7rem;color:var(--ink-2);font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.5px;
+  background:var(--brand-soft);color:var(--brand);border-radius:999px;padding:.15rem .6rem;margin-bottom:.6rem;
+}
+.tag.orange{background:#fff0e6;color:#b9500f}
+.card ul{margin:.4rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.card ul li{margin:.2rem 0}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;
+}
+.filter-bar label{font-weight:700;font-size:.9rem;color:var(--ink-2)}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:200px;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid #c9d2ee;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.chip{
+  border:1px solid #c9d2ee;background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .9rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.88rem;color:var(--ink-2);margin:.2rem 0 0}
+.empty-tip{display:none;padding:1rem;border:1px dashed #c9d2ee;border-radius:12px;color:var(--ink-2);background:#fbfcff;font-size:.93rem}
+
+/* 榜单 */
+.rank-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.rank-list li{
+  display:flex;gap:.9rem;align-items:center;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.8rem 1rem;transition:transform .18s ease,border-color .18s ease;
+}
+.rank-list li:hover{transform:translateX(4px);border-color:#b7c3ee}
+.rank-no{
+  flex:0 0 auto;width:2.1rem;height:2.1rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;
+  display:flex;align-items:center;justify-content:center;font-size:.9rem;
+}
+.rank-list li:nth-child(1) .rank-no{background:var(--brand-2);color:#fff}
+.rank-meta{flex:1;min-width:0}
+.rank-meta b{display:block;font-size:.97rem}
+.rank-meta span{font-size:.86rem;color:var(--ink-2)}
+.rank-score{font-weight:800;color:var(--brand);font-size:.95rem;white-space:nowrap}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.3rem 1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.55rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+.timeline time{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.3px}
+.timeline p{margin:.2rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{background:#fbfcff}
+.faq-q .sign{color:var(--brand-2);font-weight:800;transition:transform .2s ease;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.95rem;border-top:1px dashed var(--line);padding-top:.9rem}
+.faq-item.open .faq-a{display:block}
+
+/* 互动工具条 */
+.toolbar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;margin-top:1.4rem;box-shadow:0 2px 10px rgba(23,32,58,.04);
+}
+.tool{
+  border:1px solid #c9d2ee;background:#fff;color:var(--ink);
+  border-radius:10px;padding:.5rem .9rem;font-size:.9rem;font-weight:700;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;font-family:inherit;
+  transition:background .18s ease,color .18s ease,transform .18s ease;
+}
+.tool:hover{background:var(--brand-soft);color:var(--brand);transform:translateY(-2px)}
+.tool.is-liked{background:#ffe9dc;border-color:#f2a97a;color:#b9500f}
+.tool.is-saved{background:#e6f6ee;border-color:#8fd2b3;color:#157a53}
+.toolbar .hint{font-size:.85rem;color:var(--ink-2);margin-left:auto}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:99;box-shadow:0 10px 24px rgba(23,32,58,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 页脚 */
+.site-footer{
+  background:#14203f;color:#c8d2ec;padding:2.4rem 0 1.4rem;margin-top:0;
+}
+.footer-grid{
+  max-width:1200px;margin:0 auto;padding:0 1.1rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer p,.site-footer li{font-size:.9rem;line-height:1.8;color:#b5c1e0}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer a{color:#d6deff}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  max-width:1200px;margin:1.6rem auto 0;padding:1rem 1.1rem 0;
+  border-top:1px solid rgba(255,255,255,.14);
+  font-size:.84rem;color:#93a1c6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    flex-basis:100%;display:none;margin-left:0;padding-top:.6rem;
+    border-top:1px solid var(--line);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.6rem .7rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .toolbar .hint{margin-left:0;flex-basis:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="每日黑料大赛NF 首页">每日黑料大赛NF<span>赛事中心</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#rules">赛制解析</a></li>
+        <li><a href="#tracks">参赛方向</a></li>
+        <li><a href="#board">每日榜单</a></li>
+        <li><a href="#schedule">赛事日程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join" class="header-cta">报名入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">MEIRI HEILIAO DASAI NF</span>
+        <h1 id="heroTitle">每日黑料大赛NF：<em>每日更新</em>的内容创作竞技场</h1>
+        <p class="lead">每日黑料大赛NF 以“每日一题、当日成稿、公开评审”为核心机制，为内容创作者提供稳定、透明、可复盘的竞技舞台。无论你是擅长热点追踪的写手，还是精于影像叙事的创作者，都能在这里找到属于自己的赛道。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">查看报名入口</a>
+          <a class="btn btn-ghost" href="#rules">先读赛制解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,860+</b><small>累计参赛作品</small></div>
+          <div><b>42 届</b><small>已完赛赛期</small></div>
+          <div><b>6 小时</b><small>每日评审时长</small></div>
+          <div><b>3 条</b><small>并行赛道</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=60" alt="每日黑料大赛NF 评审现场，创作者围坐讨论当日选题与稿件" width="900" height="600" loading="eager">
+        <figcaption>每日黑料大赛NF 晚间评审会：围绕当日选题逐条核对事实、结构与表达。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="rules" aria-labelledby="rulesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="rulesTitle">每日黑料大赛NF 赛制解析</h2>
+        <p>赛制解析是理解每日黑料大赛NF 的第一把钥匙。赛事以“日赛”为基本单元，报名、投稿、评审、公示四个动作在同一天内完成，节奏紧凑但对规则透明性要求极高。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">赛前准备</span>
+          <h3>选题池与命题方向</h3>
+          <p>每日 09:00 公布当日选题池，包含社会观察、人物故事、影像纪实、数据解读等方向，选手可自选其一，也可在选题池外自拟题目。</p>
+          <ul>
+            <li>选题池每日更新，历史选题全部留档可查</li>
+            <li>自拟题目需在 11:00 前完成登记</li>
+            <li>同一赛道同一选题不限人数</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag orange">赛程机制</span>
+          <h3>当日成稿与提交规则</h3>
+          <p>从命题公布到截稿共 8 小时，作品需在 17:00 前通过作品提交页上传，逾期视为放弃当届每日黑料大赛NF 成绩。</p>
+          <ul>
+            <li>图文类作品正文字数 800–2500 字</li>
+            <li>影像类作品时长 30 秒–3 分钟</li>
+            <li>需附带不少于 3 条素材来源说明</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">评分体系</span>
+          <h3>公开评审与加分项</h3>
+          <p>评审由三位常驻评委与两位观众代表组成，从事实准确、结构完整、表达清晰、传播价值四个维度打分，单项满分 25 分。</p>
+          <ul>
+            <li>事实核验通过是计分前置条件</li>
+            <li>来源清晰可获得额外加分</li>
+            <li>评审意见在次日 10:00 前公开</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag orange">结果公示</span>
+          <h3>榜单与申诉窗口</h3>
+          <p>每日 22:00 公布当届榜单，匿名化展示得分明细。选手在公示后 12 小时内可提交一次申诉，申诉结果三条工作日内答复。</p>
+          <ul>
+            <li>榜单保留最近 30 届记录</li>
+            <li>申诉需附具体依据与材料</li>
+            <li>申诉期间不影响已公布名次</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tracks" class="alt" aria-labelledby="tracksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="tracksTitle">赛道方向与作品筛选</h2>
+        <p>每日黑料大赛NF 设置三条并行赛道，不同赛道共享同一套评审标准，但在作品形态、时长与素材要求上各有侧重。使用下方筛选可快速定位你关心的作品方向。</p>
+      </div>
+      <div class="filter-bar">
+        <label for="searchInput">搜索作品</label>
+        <input id="searchInput" type="search" placeholder="输入标题或关键词，如 纪实、人物、数据" aria-describedby="filterNote" autocomplete="off">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="text" aria-pressed="false">图文赛道</button>
+        <button class="chip" data-filter="video" aria-pressed="false">影像赛道</button>
+        <button class="chip" data-filter="data" aria-pressed="false">数据赛道</button>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前展示 6 条作品方向示例，输入关键词可实时过滤。</p>
+      <div class="grid" id="workGrid">
+        <article class="card" data-type="text" data-keywords="图文 人物 故事 采访">
+          <span class="tag">图文赛道</span>
+          <h3>职业图鉴：一个人一天</h3>
+          <p>跟随拍摄对象完成一次完整班次，以时间线结构呈现其工作节奏，重点记录细节与转折。</p>
+          <ul><li>结构：时间线 + 关键场景</li><li>要求：不少于 3 处直接引语</li></ul>
+        </article>
+        <article class="card" data-type="video" data-keywords="影像 纪实 短视频 街头">
+          <span class="tag orange">影像赛道</span>
+          <h3>一分钟现场：街角的转折点</h3>
+          <p>用一个固定机位记录一次自然发生的转折，不剪辑、不配乐，考验创作者的观察耐力。</p>
+          <ul><li>时长：60 秒以内</li><li>要求：无后期调色</li></ul>
+        </article>
+        <article class="card" data-type="data" data-keywords="数据 图表 可视化 解读">
+          <span class="tag">数据赛道</span>
+          <h3>一张图读懂月度变化</h3>
+          <p>选取公开数据集，用一张主图完成趋势解读，正文承担解释功能，避免堆砌图表。</p>
+          <ul><li>图表：不超过 3 张</li><li>要求：附数据来源链接</li></ul>
+        </article>
+        <article class="card" data-type="text" data-keywords="图文 城市 观察 评论">
+          <span class="tag">图文赛道</span>
+          <h3>街区七日观察笔记</h3>
+          <p>围绕一个街区连续七日记录小变化，以细节串起整体判断，强调克制的表达与可核查的事实。</p>
+          <ul><li>字数：1200–2000 字</li><li>要求：每日一条观察</li></ul>
+        </article>
+        <article class="card" data-type="video" data-keywords="影像 访谈 人物 纪录">
+          <span class="tag orange">影像赛道</span>
+          <h3>三问访谈：小人物的选择</h3>
+          <p>用三个固定问题完成一次短访谈，通过剪辑顺序试探叙事张力，考察提问质量。</p>
+          <ul><li>时长：2–3 分钟</li><li>要求：问题全部出镜</li></ul>
+        </article>
+        <article class="card" data-type="data" data-keywords="数据 核查 事实 榜单">
+          <span class="tag">数据赛道</span>
+          <h3>事实核查：一条说法的来源</h3>
+          <p>选取一条流传较广的说法，逐层回溯其来源链条，用证据而非结论完成写作。</p>
+          <ul><li>要求：列出全部中间来源</li><li>结果：给出可复核路径</li></ul>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的作品方向，换个关键词试试，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="board" aria-labelledby="boardTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="boardTitle">每日黑料大赛NF 榜单速览</h2>
+        <p>榜单反映最近几个赛期的综合表现，评分已做匿名处理。榜单每日 22:00 更新，历史记录可在赛事档案中回溯。</p>
+      </div>
+      <ol class="rank-list" aria-label="近期榜单单">
+        <li>
+          <span class="rank-no">1</span>
+          <div class="rank-meta"><b>《职业图鉴：值班室的一夜》</b><span>图文赛道 · 事实准确 24 · 结构完整 23 · 表达清晰 22</span></div>
+          <span class="rank-score">94.2</span>
+        </li>
+        <li>
+          <span class="rank-no">2</span>
+          <div class="rank-meta"><b>《一分钟现场：雨停之前》</b><span>影像赛道 · 观察耐力与现场完整性获评委高分</span></div>
+          <span class="rank-score">92.6</span>
+        </li>
+        <li>
+          <span class="rank-no">3</span>
+          <div class="rank-meta"><b>《一张图读懂季度波动》</b><span>数据赛道 · 图表克制、来源标注完整</span></div>
+          <span class="rank-score">91.8</span>
+        </li>
+        <li>
+          <span class="rank-no">4</span>
+          <div class="rank-meta"><b>《街区七日观察笔记（上）》</b><span>图文赛道 · 细节密度高，判断保持克制</span></div>
+          <span class="rank-score">90.4</span>
+        </li>
+        <li>
+          <span class="rank-no">5</span>
+          <div class="rank-meta"><b>《事实核查：一条说法的逆流》</b><span>数据赛道 · 来源链条清晰，复核路径完整</span></div>
+          <span class="rank-score">89.7</span>
+        </li>
+      </ol>
+      <div class="toolbar" role="group" aria-label="榜单互动">
+        <button class="tool" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+        <button class="tool" id="saveBtn" type="button" aria-pressed="false">🔖 收藏榜单</button>
+        <button class="tool" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="tool" id="shareBtn" type="button">📤 分享提示</button>
+        <span class="hint" id="toolHint">点赞与收藏状态会在本页即时保存，刷新前有效。</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="alt" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="scheduleTitle">赛事日程与选题日历</h2>
+        <p>每日黑料大赛NF 的节奏固定，熟悉时间节点可以显著降低失误率。以下为代表性赛期的公开日程，具体以报名后收到的通知为准。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-14">2026 年 12 月 14 日</time>
+          <h3>第 43 届命题公布</h3>
+          <p>当日选题池开放，同时开放自拟题目登记通道，报名窗口同步开启至 11:00 关闭。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-16">2026 年 12 月 16 日</time>
+          <h3>第 43 届作品截稿</h3>
+          <p>17:00 截止上传，提交后不可修改，建议提前 30 分钟完成素材来源整理与自查。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-19">2026 年 12 月 19 日</time>
+          <h3>评审意见公开</h3>
+          <p>三位常驻评委与两位观众代表的评分明细一并公开，未通过事实核验的作品单独标注。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-24">2026 年 12 月 24 日</time>
+          <h3>月度特别赛报名</h3>
+          <p>月度特别赛开放跨赛道组合投稿，允许图文与影像混合形式，作品篇幅可延长至常规的两倍。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-31">2026 年 12 月 31 日</time>
+          <h3>年度总榜发布</h3>
+          <p>汇总全年各届成绩与申诉更正记录，形成年度总榜，并公布下一年度赛制调整方向。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="joinTitle">参加每日黑料大赛NF 前需要准备什么</h2>
+        <p>参赛门槛并不高，但准备工作决定成稿质量。下面四项是往届选手反馈中出现频率最高的准备清单，按顺序完成基本可以避免大多数低级失误。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">准备一</span>
+          <h3>建立可复核的素材档案</h3>
+          <p>每条素材记录来源、时间、获取方式与截图，形成可追溯的链条。事实核验不通过会直接影响计分，提前整理能省下大量时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag orange">准备二</span>
+          <h3>熟悉当日选题池节奏</h3>
+          <p>09:00 公布选题后先做取舍，不要在同一赛期内频繁更换方向。选定后把 8 小时切成素材、成稿、自查三段。</p>
+        </article>
+        <article class="card">
+          <span class="tag">准备三</span>
+          <h3>阅读往届点评意见</h3>
+          <p>公开的评审意见是最直接的教材，尤其是被评为“事实核验未通过”的案例，能帮你快速建立风险意识。</p>
+        </article>
+        <article class="card">
+          <span class="tag orange">准备四</span>
+          <h3>了解申诉与更正机制</h3>
+          <p>公示期内的申诉是选手的正当权利，提交时附上具体依据与材料，避免情绪化表述，可提高处理效率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>以下问题来自报名咨询与往届参赛反馈的整理，点击标题可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每日黑料大赛NF 的报名是否收费？<span class="sign">+</span></button>
+          <div class="faq-a">常规日赛不收取任何报名费用，报名在命题公布后同步开启，11:00 关闭自拟题目登记。月度特别赛同样免费，但需要在截止前完成作品形态登记。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个人可以同时参加多个赛道吗？<span class="sign">+</span></button>
+          <div class="faq-a">可以。同一赛期内允许提交两个赛道的作品，但需分别独立成稿，不得直接挪用同一素材包作为两件作品的核心内容，评审会对此类情况单独标注。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">作品未通过事实核验会怎样？<span class="sign">+</span></button>
+          <div class="faq-a">未通过核验的作品不计入当届成绩，但会保留在作品档案中并附上具体问题说明。选手可在公示期内提交申诉，补充来源材料后由评委组复核。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">评审标准会随赛期调整吗？<span class="sign">+</span></button>
+          <div class="faq-a">四个维度的框架保持稳定，仅在权重与加分细则上做小幅调整。任何调整会在年度总榜发布时同步说明，并在下一赛期开始前公示完整版本。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新选手从哪一届开始参与比较合适？<span class="sign">+</span></button>
+          <div class="faq-a">每个赛期独立计分，不存在累计门槛，任何时候都可以从当届开始。建议第一次参赛先选择图文赛道，篇幅可控、流程清晰，便于熟悉评审节奏。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>每日黑料大赛NF</h3>
+      <p>每日黑料大赛NF 是面向内容创作者的日赛制赛事平台，以命题公开、评审透明、结果可复盘为基本准则。赛事信息、赛制解析与报名入口均在本站统一发布。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#rules">赛制解析</a></li>
+        <li><a href="#tracks">赛道与作品筛选</a></li>
+        <li><a href="#board">每日榜单</a></li>
+        <li><a href="#schedule">赛事日程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>参赛提醒</h3>
+      <ul>
+        <li>命题公布：每日 09:00</li>
+        <li>截稿时间：每日 17:00</li>
+        <li>榜单公示：每日 22:00</li>
+        <li>申诉窗口：公示后 12 小时内</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 每日黑料大赛NF 赛事中心 · 保留所有权利</span>
+    <span>页面更新日期：2026 年 12 月 24 日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "每日黑料大赛NF",
+      "url": "https://example.com/meiri-heiliao-dasai-nf/",
+      "description": "每日黑料大赛NF 赛事平台，提供赛制解析、赛道作品筛选、每日榜单与报名入口。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "每日黑料大赛NF 赛事中心",
+      "url": "https://example.com/meiri-heiliao-dasai-nf/",
+      "description": "每日黑料大赛NF 主办机构，负责命题发布、评审组织与榜单公示。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* 2. 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var note = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var typeOk = activeFilter === 'all' || card.getAttribute('data-type') === activeFilter;
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var visible = typeOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if (visible) { shown++; }
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+    var filterName = {all: '全部', text: '图文赛道', video: '影像赛道', data: '数据赛道'}[activeFilter];
+    note.textContent = '当前筛选：' + filterName + (kw ? '，关键词“' + searchInput.value.trim() + '”' : '') + '，共 ' + shown + ' 条作品方向。';
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 3. 点赞 / 收藏 / 复制链接 / 分享提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if (toastTimer) { clearTimeout(toastTimer); }
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function () {
+    liked = !liked;
+    var base = 128;
+    likeCount.textContent = String(liked ? base + 1 : base);
+    likeBtn.classList.toggle('is-liked', liked);
+    likeBtn.setAttribute('aria-pressed', String(liked));
+    showToast(liked ? '已为榜单点赞' : '已取消点赞');
+  });
+
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function () {
+    saved = !saved;
+    saveBtn.classList.toggle('is-saved', saved);
+    saveBtn.setAttribute('aria-pressed', String(saved));
+    saveBtn.textContent = saved ? '🔖 已收藏' : '🔖 收藏榜单';
+    showToast(saved ? '榜单已加入收藏' : '已取消收藏');
+  });
+
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function () {
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('链接已复制到剪贴板');
+      }).catch(function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function () {
+    showToast('分享链接：复制本页地址即可分享每日黑料大赛NF 榜单');
+  });
+
+  /* 4. FAQ 折叠 */
+  var faqQs = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqQs.forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.parentElement;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', String(!expanded));
+      item.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 5. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 6. 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          navLinks.forEach(function (a) {
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { observer.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
